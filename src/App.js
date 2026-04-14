@@ -34,8 +34,8 @@ const PROJECTS = [
   },
   {
     name: 'Clock',
-    tag: 'Live clock · UI',
-    blurb: 'Analogue and digital time with smooth transitions.',
+    tag: 'Live Clock · UI',
+    blurb: 'Analogue and Digital time with smooth transitions.',
     href: 'https://zeeshankashif.github.io/clocked/',
     image:
       'https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=1200&q=80',
@@ -95,9 +95,9 @@ function ExperienceSection() {
     <section id="experience" className="section section--tight" ref={ref}>
       <div className={`section-inner reveal ${active ? 'reveal--in' : ''}`}>
         <p className="eyebrow">Experience</p>
-        <h2 className="section-title">Skills in motion</h2>
+        <h2 className="section-title">Skills in Motion</h2>
         <p className="section-lead">
-          Bars fill each time this block enters the viewport—scroll away and back to replay.
+         Here I've shown my experience in the form of Graphics , because brainless people doesn't understand simple numerics ( like you and me )
         </p>
 
         <div className="chart-card glass-panel">
@@ -216,7 +216,7 @@ function AboutSection() {
         </div>
       </div>
       <footer className="site-footer">
-        <span>© {new Date().getFullYear()} Zeeshan Kashif</span>
+        <span>© {new Date().getFullYear()} Verified : Zeeshan Kashif</span>
       </footer>
     </section>
   );
@@ -241,7 +241,7 @@ function App() {
               <div className="photo-wrap">
                 <img
                   className="hero-photo"
-                  src={`${process.env.PUBLIC_URL}/zeeshan.png`}
+                  src={`${process.env.PUBLIC_URL}/zeezee.jpg`}
                   alt="Zeeshan Kashif"
                   width={340}
                   height={340}
@@ -254,7 +254,7 @@ function App() {
                 Zeeshan Kashif
               </h1>
               <p className="hero-sub">
-              Your CARETAKER , I mean MONEY
+                  I Like Cats 
               
               </p>
               <div className="hero-ctas">
